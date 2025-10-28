@@ -1,0 +1,120 @@
+.input {
+      background-color: white;
+      width: auto;
+      border: 1px solid #9EEAE7;
+      padding: 20px;
+      margin: 20px;
+    }
+    .head{
+    background-color: #9EEAE7;
+    width: auto;
+    margin-bottom: 20px;
+    margin: 20px;
+    }
+    
+        *{
+    font-family: 'Poppins', sans-serif;
+            color: #31708F;
+     -webkit-user-select: none;
+    -moz-user-select: -moz-none;
+    -o-user-select: none;
+    user-select: none;
+}
+a {
+  text-decoration: none;
+}
+        a:hover {
+  text-decoration: underline;
+}
+
+.container{
+  width:90%;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(120px,1fr));
+  grid-gap:20px;
+    grid-auto-flow: dense;
+    
+/*   overflow-x:scroll; */
+}
+.container .li{
+   grid-column-end: span 2;
+
+}
+
+.container .item {
+ margin: auto;
+ padding: -5px;
+ display:flex;
+  flex-direction:column;
+  align-items:center;
+    
+}
+
+.container .item img{
+  width:160px;
+  box-shadow:0 5px 7px rgba(0,0,0,.3);
+  transition:all .3s;
+  border-radius:5px;
+  border:3px solid #fff;
+  cursor:pointer;
+  transform:scale(0.8);
+    
+}
+
+.container .item p{
+  color:#31708F;
+  font-family:arial;
+  letter-spacing:0.5px;
+}
+
+.container .item img:hover
+{
+  transform:scale(1);
+  box-shadow:0 8px 12px rgba(0,0,0,.5);
+  border-radius:5px;
+  outline:none;
+  border-color:tomato;
+}
+.container .item img:hover ~ p{
+  font-weight:bolder;
+  letter-spacing:0.8px;
+}
+@media (max-width:948px)
+{
+  .container{
+    width:95%;
+  }
+}
+
+@media (max-width:560px){
+    .container{
+        grid-gap: 1px;
+    grid-template-columns: repeat(2,1fr);
+    margin-right: 2vh;
+    }
+  .container .item{
+    display:inherit;
+    flex-direction:column;
+      
+  }
+  .container .item img{
+    width:120px;
+      
+  }
+    .container .item p{
+    font-size: 13px;
+    }
+}
+
+        li{
+              display: inline-block;
+         color: transparent;
+          
+
+        }  
+
+
+
+/*for movies section*/
+

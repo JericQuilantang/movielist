@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Jakeprall</title>
+    <base href="../../../">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="../assets/favicon.ico">
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">    
+  <link href="https://unpkg.com/video.js/dist/video-js.css" rel="stylesheet">
+  <script src="https://unpkg.com/video.js/dist/video.js"></script>
+  <script src="https://unpkg.com/videojs-contrib-hls/dist/videojs-contrib-hls.js"></script>
+     <link rel="stylesheet" href="https://demo.screen9.com:8081/demos/grbla/hlsvtt/6207/video-js.css" />
+      <script src="money-heist-korea/srtconvert.js"></script>
+
+
+    
+    <style>
+        *{
+            color: #31708F;
+        }
+    .input {
+      background-color: white;
+      width: auto;
+      border: 1px solid #9EEAE7;
+      padding: 20px;
+      margin: 20px;
+    }
+    .head{
+    background-color: #9EEAE7;
+    width: auto;
+    margin-bottom: 20px;
+    margin: 20px;
+    }
+    
+        *{
+    font-family: 'Poppins', sans-serif;
+     -webkit-user-select: none;
+    -moz-user-select: -moz-none;
+    -o-user-select: none;
+    user-select: none;
+} 
+        
+        
+        #sample_video::cue {
+background-color: #D3FFC0;
+color: #FFC0CB;
+outline-style: solid;
+outline-color: #FF5D7A;
+font-size: 32px;
+font-family: "Times New Roman", cursive;
+}
+        
+        .iframe-container {
+  position: relative;
+  padding-bottom: 55%; /* 4:3 aspect ratio */
+  height: 0;
+  overflow: hidden;
+}
+
+.iframe-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+} 
+        
+
+.list-container {
+  flex: 1;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+        a {
+  text-decoration: none;
+}
+        a:hover {
+  text-decoration: underline;
+}
+
+    </style>
+</head>
+<body class="bg-light">
+<!--    Navigation bar-->
+   <nav class="navbar navbar-expand-lg navbar-light" style="margin: 20px; background-color: #9EEAE7;">
+  <div class="container-fluid">
+   <a class="navbar-brand" href="../">
+    <img src="../assets/logo.png" width="190" height="auto" alt="">
+  </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="../">Home</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="../tv-shows">TV Shows</a>
+        </li>
+          <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="../nba-live">NBA Live Streaming</a>
+        </li>
+        
+      </ul>
+    </div>
+  </div>
+</nav>
+    
+<!--    Body-->    
+       
+  
+  <div class="container">
+    <h2>Now Playing: Money Heist: Korea - Season 1 Episode 3</h2>
+      <video id="my_video_1" class="video-js vjs-fluid vjs-default-skin" controls preload="auto"
+  data-setup='{}'>
+    <source src="https://t-ca-1.dokicloud.one/_v9/540bd7ccc2046837874dee448ed88e80111f71f8d2f806ee7f678f195f5b50127462745a28437a185415d0bf6430d9755bfd6d6ae8de475e0484be2eae382737619d702956d81d63a6be53485e01cd38b35558b5a1d5df22eeb0ca306a8ab8c2ada2ec47bf298c85b6b6610fc42e5d2adfb3e5e9b064d7552262cfe9e690d3cc/720/index.m3u8">
+        <track label="English" kind="subtitles" srclang="en" src="money-heist-korea/subtitle/Money.Heist.Korea.Joint.Economic.Area.S01E03.1080p.NF.WEB-DL.DUAL.DDP5.1.Atmos.H.264-SMURF.vtt" default />
+  </video>
+  </div> 
+    <div style="border: 1px solid #9EEAE7; margin: 20px;" class="text-black bg-white">
+    <h5 style="margin-top: 20px; margin-left: 20px;">Season 1:</h5>
+    <div class="container" style="display: flex; margin: 20px;">
+  <div class="list-container">
+    <ul class="list">
+      <a href="money-heist-korea/s1/ep1"><li>Episode 1</li></a>
+      <a href="money-heist-korea/s1/ep2"><li>Episode 2</li></a>
+      <a href="money-heist-korea/s1/ep3"><li>Episode 3</li></a>
+      <a href="money-heist-korea/s1/ep4"><li>Episode 4</li></a>
+    </ul>
+  </div>
+  <div class="list-container">
+    <ul class="list">
+      <a href="money-heist-korea/s1/ep5"><li>Episode 5</li></a>
+      <a href="money-heist-korea/s1/ep6"><li>Episode 6</li></a>
+      <a href="money-heist-korea/s1/ep7"><li>Episode 7</li></a>
+      <a href="money-heist-korea/s1/ep8"><li>Episode 8</li></a>
+    </ul>
+  </div>
+  <div class="list-container">
+    <ul class="list">
+      <a href="money-heist-korea/s1/ep9"><li>Episode 9</li></a>
+      <a href="money-heist-korea/s1/ep10"><li>Episode 10</li></a>
+      <a href="money-heist-korea/s1/ep11"><li>Episode 11</li></a>
+      <a href="money-heist-korea/s1/ep12"><li>Episode 12</li></a>
+    </ul>
+  </div>
+</div>
+</div>
+
+
+    
+</body>
+    <footer class="text-center text-black bg-white" style="border: 1px solid #9EEAE7; margin: 20px;">
+    <!-- Grid container -->
+
+    <!-- Grid container -->
+  
+    <!-- Copyright -->
+    <div class="text-center p-3">
+      © 2022 Copyright: Jake Prall
+    </div>
+    <!-- Copyright -->
+  </footer>
+    
+            <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <script src="https://vjs.zencdn.net/ie8/ie8-version/videojs-ie8.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/videojs-contrib-hls/5.14.1/videojs-contrib-hls.js"></script>
+<script src="https://vjs.zencdn.net/7.2.3/video.js"></script>
+      <script src='https://demo.screen9.com:8081/demos/grbla/hlsvtt/6207/video.js'></script>
+
+<script>
+var player = videojs('my_video_1');
+player.on('ready', function() {
+  player.vhs = null;
+}
+    
+</script>
+</html>
+
+

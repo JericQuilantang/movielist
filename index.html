@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Jakeprall</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+
+    <script type="text/javascript" src="jquery-3.3.1.slim.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p"
+      crossorigin="anonymous"
+    ></script>
+    <script type="text/javascript"></script>
+  </head>
+  <body class="bg-light">
+    <!--    Navigation bar-->
+
+    <nav
+      class="navbar navbar-expand-lg navbar-light"
+      style="margin: 20px; background-color: #9eeae7"
+    >
+      <div class="container-fluid">
+        <a class="navbar-brand" href=" ">
+          <img src="assets/logo.png" width="190" height="auto" alt="" />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href=" ">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="tv-shows"
+                >TV Shows</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" aria-current="page" href="nba-live"
+                >NBA Live Streaming</a
+              >
+            </li>
+          </ul>
+          <form class="d-flex">
+            <input
+              class="form-control me-2"
+              type="text"
+              id="myInput"
+              onkeyup="myFunction()"
+              placeholder="Search here"
+              aria-label="Search"
+            />
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <!--    Body-->
+    <div
+      class="border border-info text-black rounded bg-light"
+      style="margin: 20px"
+    >
+      <div class="p-2 bg-white">
+        Can't seem to find the movie you're looking for? You can suggest a movie
+        on my telegram -><a href="https://t.me/jakeprallmoviesuggestion_bot"
+          >Click this link!</a
+        >
+      </div>
+    </div>
+    <div class="input">
+      <div
+        class="text-black rounded bg-light"
+        style="border: 1px solid #9eeae7"
+      >
+        <div class="p-2">Recently Added</div>
+      </div>
+      <ul id="myUL">
+        <div class="container mt-5" style="text-align: center">
+          <li>
+            <a href="movies/money-heist-korea/">
+              <div class="item">
+                <img
+                  src="https://resizing.flixster.com/RDlGcNaA0dIfEJku6xO2jvlnZu8=/ems.cHJkLWVtcy1hc3NldHMvdHZzZWFzb24vNDZlNzMzZDUtZmQ4My00N2E5LWEwNzgtZTg3ZmZlNzMyMGJiLmpwZw=="
+                  alt=""
+                />
+                <p>Money Heist: Korea [1x12]</p>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="movies/glass-onion-a-knives-out-mystery/">
+              <div class="item">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/en/6/62/Glass_Onion_poster.jpg"
+                  alt=""
+                />
+                <p>Glass Onion: A Knives Out Mystery</p>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="movies/bullet-train/">
+              <div class="item">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSj-9CbAdyu8e8co_WEHc4MWKb_icB_SsBdAvB21IYc&s"
+                  alt=""
+                />
+                <p>Bullet Train</p>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="movies/smile/">
+              <div class="item">
+                <img
+                  src="https://m.media-amazon.com/images/M/MV5BZjE2ZWIwMWEtNGFlMy00ZjYzLWEzOWEtYzQ0MDAwZDRhYzNjXkEyXkFqcGdeQXVyMTUzMTg2ODkz._V1_.jpg"
+                  alt=""
+                />
+                <p>Smile</p>
+              </div>
+            </a>
+          </li>
+          <li>
+            <a href="movies/avatar/">
+              <div class="item">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/en/d/d6/Avatar_%282009_film%29_poster.jpg"
+                  alt=""
+                />
+                <p>Avatar</p>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="movies/avatar2/">
+              <div class="item">
+                <img
+                  src="https://pbs.twimg.com/media/FSUlXqCaUAAjj3d.jpg:large"
+                  alt=""
+                />
+                <p>Avatar: The Way of Water</p>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="movies/spiderman-no-way-home/">
+              <div class="item">
+                <img
+                  src="https://m.media-amazon.com/images/M/MV5BZWMyYzFjYTYtNTRjYi00OGExLWE2YzgtOGRmYjAxZTU3NzBiXkEyXkFqcGdeQXVyMzQ0MzA0NTM@._V1_FMjpg_UX1000_.jpg"
+                  alt=""
+                />
+                <p>Spider-Man: No Way Home</p>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="movies/black-adam/">
+              <div class="item">
+                <img
+                  src="https://m.media-amazon.com/images/M/MV5BYzZkOGUwMzMtMTgyNS00YjFlLTg5NzYtZTE3Y2E5YTA5NWIyXkEyXkFqcGdeQXVyMjkwOTAyMDU@._V1_.jpg"
+                  alt=""
+                />
+                <p>Black Adam</p>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="movies/black-panther-wakanda-forever/">
+              <div class="item">
+                <img
+                  src="https://m.media-amazon.com/images/M/MV5BNTM4NjIxNmEtYWE5NS00NDczLTkyNWQtYThhNmQyZGQzMjM0XkEyXkFqcGdeQXVyODk4OTc3MTY@._V1_FMjpg_UX1000_.jpg"
+                  alt=""
+                />
+                <p>Black Panther: Wakanda Forever</p>
+              </div>
+            </a>
+          </li>
+        </div>
+      </ul>
+    </div>
+  </body>
+  <footer
+    class="text-center text-black bg-white"
+    style="border: 1px solid #9eeae7; margin: 20px"
+  >
+    <div class="text-center p-3">© 2022 Copyright: Jeric Quilantang</div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // filter funcion
+    filterSelection("all");
+    function filterSelection(c) {
+      var x, i;
+      x = document.getElementsByClassName("filterDiv");
+      if (c == "all") c = "";
+      for (i = 0; i < x.length; i++) {
+        w3RemoveClass(x[i], "show");
+        if (x[i].className.indexOf(c) > -1) w3AddClass(x[i], "show");
+      }
+    }
+
+    function w3AddClass(element, name) {
+      var i, arr1, arr2;
+      arr1 = element.className.split(" ");
+      arr2 = name.split(" ");
+      for (i = 0; i < arr2.length; i++) {
+        if (arr1.indexOf(arr2[i]) == -1) {
+          element.className += " " + arr2[i];
+        }
+      }
+    }
+
+    function w3RemoveClass(element, name) {
+      var i, arr1, arr2;
+      arr1 = element.className.split(" ");
+      arr2 = name.split(" ");
+      for (i = 0; i < arr2.length; i++) {
+        while (arr1.indexOf(arr2[i]) > -1) {
+          arr1.splice(arr1.indexOf(arr2[i]), 1);
+        }
+      }
+      element.className = arr1.join(" ");
+    }
+
+    var btnContainer = document.getElementById("myBtnContainer");
+    var btns = btnContainer.getElementsByClassName("btn");
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].addEventListener("click", function () {
+        var current = document.getElementsByClassName("active");
+        current[0].className = current[0].className.replace(" active", "");
+        this.className += " active";
+      });
+    }
+
+    function gendrop() {
+      var x = document.getElementById("genres");
+      var dropicon = document.getElementById("dropicon");
+      if (x.style.display === "block") {
+        x.style.display = "none";
+        dropicon.style.color = "white";
+      } else {
+        x.style.display = "block";
+        dropicon.style.color = "black";
+      }
+    }
+
+    function usermodal() {
+      var usermodal = document.getElementById("usermodal");
+      if (usermodal.style.display === "inline") {
+        usermodal.style.display = "none";
+      } else {
+        usermodal.style.display = "inline";
+      }
+    }
+
+    function myOverFunction() {
+      var margin = document.getElementById("icon");
+      var icon = document.getElementById("icon2");
+      if (margin.style.marginRight === "15px") {
+        margin.style.marginRight = "10px";
+      } else {
+        margin.style.marginRight = "15px";
+      }
+    }
+
+    function myFunction() {
+      var input, filter, ul, li, a, i, txtValue;
+      input = document.getElementById("myInput");
+      filter = input.value.toUpperCase();
+      ul = document.getElementById("myUL");
+      li = ul.getElementsByTagName("li");
+      for (i = 0; i < li.length; i++) {
+        a = li[i].getElementsByTagName("a")[0];
+        txtValue = a.textContent || a.innerText;
+        if (txtValue.toUpperCase().indexOf(filter) > -1) {
+          li[i].style.display = "";
+        } else {
+          li[i].style.display = "none";
+        }
+      }
+    }
+
+    function sortList() {
+      document.getElementById("sortedtxt").innerHTML = "Sorted A-Z";
+      document.getElementById("sortedtitle").innerHTML = "BFMAS - Sorted A-Z";
+      var list, i, switching, b, shouldSwitch;
+      list = document.getElementById("myUL");
+      switching = true;
+      while (switching) {
+        switching = false;
+        b = list.getElementsByTagName("LI");
+        for (i = 0; i < b.length - 1; i++) {
+          shouldSwitch = false;
+
+          if (b[i].innerHTML.toLowerCase() > b[i + 1].innerHTML.toLowerCase()) {
+            shouldSwitch = true;
+            break;
+          }
+        }
+        if (shouldSwitch) {
+          b[i].parentNode.insertBefore(b[i + 1], b[i]);
+          switching = true;
+        }
+      }
+    }
+
+    // Darkmode function
+    function darkmode() {
+      var body, navbar1;
+      body = document.body;
+      body.classList.toggle("dark-mode");
+    }
+
+    // On click scroll top
+    function topFunction() {
+      document.body.scrollTop = 0;
+      document.documentElement.scrollTop = 0;
+    }
+  </script>
+</html>
